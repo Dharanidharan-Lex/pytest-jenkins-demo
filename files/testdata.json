@@ -1,0 +1,22 @@
+{
+  "test_cases": [
+    {
+      "id": "TC001",
+      "username": "admin",
+      "password": "1234",
+      "expected": "PASS"
+    },
+    {
+      "id": "TC002",
+      "username": "guest",
+      "password": "wrong",
+      "expected": "FAIL"
+    },
+    {
+      "id": "TC003",
+      "username": "admin",
+      "password": "wrong",
+      "expected": "FAIL"
+    }
+  ]
+}
